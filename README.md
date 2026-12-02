@@ -2,7 +2,7 @@
 
 ## Overview
 
-A Python automation template to help speed up building future automation projects.
+A Python portfolio project demonstrating reusable automation architecture and modular software design.
 
 This project provides a structured starting point with a simple, modular architecture, configuration management, logging, and a main execution flow.
 
@@ -73,6 +73,15 @@ You will see logs in the console and a log file in the `logs/` folder.
 
 ## Notes
 
-This is a learning project built while practicing Python automation. It provides a simple, clean, and structured starting point for building automation scripts.
+This is a learning project built while practicing Python automation. It demonstrates my approach to designing structured, reusable automation systems.
 
 Last updated: January 2026
+
+
+## Copyright and usage
+
+Copyright (c) 2026 Ola Jamous (GitHub: @jamous-max). All rights reserved.
+
+This project is published for professional portfolio and demonstration purposes only. It is not an open-source template offered for unrestricted reuse.
+
+See [LICENSE](LICENSE) for usage restrictions.
